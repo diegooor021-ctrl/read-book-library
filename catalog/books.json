@@ -1,0 +1,28 @@
+{
+  "version": "1.0.1",
+  "updatedAt": "2027-01-01T06:59:59.242Z",
+  "books": [
+    {
+      "id": "habitos-atomicos-en-accion-a24391",
+      "title": "Habitos atómicos en acción",
+      "author": "James Clear",
+      "description": "Una guía práctica e interactiva diseñada para transformar las ideas de Hábitos atómicos en acciones concretas. A través de ejercicios, plantillas y reflexiones, James Clear enseña cómo construir rutinas positivas, eliminar hábitos perjudiciales y mantener cambios duraderos. Incluye estrategias para superar obstáculos, adaptar los hábitos a diferentes etapas de la vida y mejorar un 1 % cada día para alcanzar objetivos personales.",
+      "language": "Spanish",
+      "genre": "Education",
+      "categories": [],
+      "publisher": "Diana",
+      "publishedYear": 2025,
+      "isbn": "",
+      "pageCount": 326,
+      "edition": "",
+      "status": "published",
+      "filePath": "/books/habitos-atomicos-en-accion-a24391/book.epub",
+      "coverPath": "/books/habitos-atomicos-en-accion-a24391/cover.jpg",
+      "fileMime": "application/epub+zip",
+      "fileSizeBytes": 825786,
+      "fileSha256": "84e050c1f1e289e50ce13c39d7477e115a8ac5daff2de4c06bfa4083c645aa05",
+      "publishedAt": "2027-01-01T06:59:55.069Z",
+      "updatedAt": "2027-01-01T06:59:55.069Z"
+    }
+  ]
+}
