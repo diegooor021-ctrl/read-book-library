@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "catalogVersion": "1.0.1",
+  "publishedAt": "2027-01-01T06:59:59.242Z",
+  "totalPublishedBooks": 1,
+  "languages": [
+    "Spanish"
+  ],
+  "categories": [
+    "Education"
+  ],
+  "indexPath": "/catalog/books.json",
+  "repository": "diegooor021-ctrl/read-book-library"
+}
